@@ -1,4 +1,4 @@
-The following tweaks to `~/.php/5.4/phprc` should make Dreamhost play much nicer.
+The following tweaks to `~/.php/5.4/phprc` should make Dreamhost play much nicer. (If you're using a version other than PHP 5.4, you'll need to substitute `5.4` for the PHP version number you're using for your site.)
 
 ```
 ;;; Increase limits
